@@ -10,7 +10,7 @@ Vegan & Animal Rights  ·   Boulderer & traveler  ·   Antwerp, Belgium
 
 Languages: Spanish (Native) · Dutch (B2) · English (B2)
 
- Open to junior frontend opportunities, environmental technician, mineralogy, or photography-adjacent roles
+Open to entry-level web development, IT hardware and support, GIS, environmental and photography-related roles
 
 ---
 
@@ -18,7 +18,7 @@ Languages: Spanish (Native) · Dutch (B2) · English (B2)
 
 ###  About Me
 
-I build digital solutions shaped by the precision of earth sciences, a deep commitment to animal rights, and an eye for photographic composition.
+I am a geoscience technician and photographer based in Belgium, learning web development through personal projects. My professional background is in geology, surveying and quality control. I use AI-assisted coding as a learning tool and am looking for an opportunity to develop my technical skills in a professional team.
 
 -  **Ethics & Compassion:** I'm vegan and I care about animal rights, not as a side note but as something that shapes how I see technology and progress in general. To me, none of it means much if it doesn't also make room for empathy toward every living being.
   
@@ -54,3 +54,20 @@ I build digital solutions shaped by the precision of earth sciences, a deep comm
     </td>
   </tr>
 </table>
+
+## Selected projects
+
+| Project | Focus |
+| --- | --- |
+| [Smart Field-Photo Inspector](https://github.com/PatoPitaya/Proyect-Surveyor) | Browser-based mapping, georeferenced photos and PDF inspection reports. |
+| [BlueDot](https://github.com/PatoPitaya/BlueDot) | Experimental browser-based image editing and GPU processing. |
+| [The Pale Blue Dot](https://github.com/PatoPitaya/thepalebluedot) | Photography portfolio with a Python backend and web interface. |
+
+## Practical IT skills and current learning
+
+- Personal PC assembly, hardware configuration and Windows installation.
+- Self-directed learning with HTML, CSS, JavaScript, React, Vite and Python.
+- VS Code, GitHub and local AI tools, including Ollama.
+- Personal software projects developed with AI assistance; I am not claiming professional software development or enterprise helpdesk experience.
+
+Photography portfolio: [thepalebluedot.be](https://www.thepalebluedot.be)
